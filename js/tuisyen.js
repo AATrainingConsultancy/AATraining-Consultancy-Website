@@ -31,7 +31,7 @@ function render(t, site, footer, lang) {
         <ul class="t-facts">${t.facts.map(f => `<li>${icon(f.icon)}${f.text}</li>`).join("")}</ul>
         <div class="t-actions">${link(t.form_url, t.student_btn, "t-btn")}${link(wa(t.ask_message), t.ask_btn, "t-btn-line")}</div>
       </div>
-      <img src="images/room1-tuition.png" alt="${t.name}">
+      <img src="images/logo-tuisyen-large.webp" alt="Logo ${t.name}" width="380" height="380">
     </div></section>
 
     <section class="t-section alt"><div class="container">

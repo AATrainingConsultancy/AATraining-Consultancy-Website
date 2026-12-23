@@ -161,6 +161,7 @@
   "tuition": {
     "_comment": "TUITION CENTRE — used by the homepage banner and tuisyen.html. Early bird prices disappear by themselves after 'early_bird_until' (YYYY-MM-DD).",
     "name": "Pusat Tuisyen Dr Aziz",
+    "logo": "images/logo-tuisyen.png",
     "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSeM0xZYv8j2obRwgU_WiZ9Wfy6Ktz3hme25_JzKpt4qIIsTtA/viewform",
     "early_bird_until": "2026-12-31",
     "page_title": "Pusat Tuisyen Dr Aziz | Tuition in Ipoh",

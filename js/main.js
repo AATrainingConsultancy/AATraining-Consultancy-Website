@@ -225,6 +225,7 @@ function populateTuitionBanner(t, site) {
   const tutor = "https://wa.me/" + site.contact.whatsapp_number + "?text=" + encodeURIComponent(t.tutor_message);
   set("tuition-banner", `
     <div style="background-color:#0B2447;border-radius:24px;padding:3rem 1.5rem;text-align:center;border:1px solid rgba(245,166,35,0.3);">
+      <img src="${t.logo}" alt="Logo ${t.name}" loading="lazy" width="150" height="150" style="display:block;margin:0 auto 1.25rem;">
       ${badge(t.banner.badge)}
       <h2 class="font-display" style="font-size:clamp(1.75rem,4vw,2.25rem);font-weight:800;color:#FFFFFF;margin-bottom:0.75rem;">${t.name}</h2>
       <p style="color:#cbd5e1;max-width:620px;margin:0 auto 0.75rem;line-height:1.7;">${t.banner.text}</p>

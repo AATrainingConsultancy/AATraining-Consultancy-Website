@@ -238,6 +238,7 @@
   "tuition": {
     "_comment": "PUSAT TUISYEN — digunakan untuk banner laman utama dan halaman tuisyen.html. Harga awal hilang sendiri selepas tarikh 'early_bird_until' (TTTT-BB-HH).",
     "name": "Pusat Tuisyen Dr Aziz",
+    "logo": "images/logo-tuisyen.png",
     "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSeM0xZYv8j2obRwgU_WiZ9Wfy6Ktz3hme25_JzKpt4qIIsTtA/viewform",
     "early_bird_until": "2026-12-31",
     "page_title": "Pusat Tuisyen Dr Aziz | Tuisyen di Ipoh",
