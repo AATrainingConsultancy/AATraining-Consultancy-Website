@@ -59,6 +59,10 @@
         "href": "#trainers"
       },
       {
+        "label": "Program",
+        "href": "#program"
+      },
+      {
         "label": "Klien",
         "href": "#klien"
       },
@@ -77,6 +81,7 @@
     "description": "Peneraju latihan korporat berimpak tinggi, pembangunan sistem kecerdasan buatan (AI), khidmat kepakaran pusaka & wasiat, serta pusat sewaan ruang acara lengkap di Ipoh, Perak.",
     "btn_primary_text": "Terokai Kursus & Konsultasi",
     "btn_primary_href": "#kursus-konsultansi",
+    "btn_programs_text": "Lihat Program Kami",
     "btn_secondary_text": "Tempah Bilik Seminar",
     "btn_secondary_href": "#fasiliti",
     "stats": [
@@ -398,6 +403,89 @@
     ],
     "bottom_note": "Kami sedang berkembang! Jurulatih berpengalaman dialu-alukan untuk memohon."
   },
+  "programs": {
+    "_comment": "SEKSYEN PROGRAM YANG TELAH DIJALANKAN — Tambah program baharu dalam 'items'",
+    "section_badge": "Program Kami",
+    "section_title": "Program Yang Telah Dijalankan",
+    "section_description": "Bengkel praktikal yang dianjurkan oleh AATC untuk komuniti, pelajar dan usahawan di Ipoh.",
+    "poster_text": "Lihat Poster",
+    "btn_text": "Anjurkan Program Seperti Ini",
+    "whatsapp_message": "Hai AATC, saya berminat untuk menganjurkan program seperti {program}.",
+    "items": [
+      {
+        "title": "Kenali AI, Mudahkan Hidup Anda",
+        "tag": "Bengkel Komuniti AI Siri 1",
+        "photo": "images/program-ai-siri1.jpg",
+        "photo_position": "center",
+        "poster": "",
+        "date": "19 September 2026",
+        "participants": "10 - 20 peserta",
+        "description": "Bengkel asas percuma untuk orang awam. Peserta belajar menggunakan AI sebagai pembantu harian dengan telefon bimbit."
+      },
+      {
+        "title": "Automasi AI Untuk Bisnes & Kerja Harian",
+        "tag": "Bengkel Komuniti AI Siri 2",
+        "photo": "images/program-ai-siri2-poster.jpg",
+        "photo_position": "center 5%",
+        "poster": "images/program-ai-siri2-poster.jpg",
+        "date": "19 Disember 2026",
+        "participants": "10 - 20 peserta",
+        "description": "Sesi hands-on tahap pertengahan tentang automasi AI untuk kerja harian dan bisnes kecil."
+      },
+      {
+        "title": "Bengkel Edu Games: Cipta Game Guna AI",
+        "tag": "Program Pelajar",
+        "photo": "images/program-edu-games-poster.jpg",
+        "photo_position": "center 5%",
+        "poster": "images/program-edu-games-poster.jpg",
+        "date": "19 Disember 2026",
+        "participants": "10 - 20 peserta",
+        "description": "Program cuti sekolah untuk pelajar Tahun 1 hingga IPTA mencipta permainan pendidikan menggunakan AI."
+      }
+    ],
+    "gallery_title": "Suasana Bengkel AI di AATC",
+    "gallery": [
+      {
+        "photo": "images/program-galeri1.jpg",
+        "alt": "Peserta bengkel AI di bilik latihan AATC"
+      },
+      {
+        "photo": "images/program-galeri2.jpg",
+        "photo_position": "right center",
+        "alt": "Jurulatih mengendalikan sesi bengkel AI di AATC"
+      }
+    ],
+    "feedback": {
+      "title": "Maklum Balas Peserta",
+      "stats": [
+        {
+          "value": "5/5",
+          "label": "menilai bengkel Baik atau Sangat Baik"
+        },
+        {
+          "value": "5/5",
+          "label": "mahu dihubungi untuk program seterusnya"
+        },
+        {
+          "value": "3/5",
+          "label": "sangat yakin untuk terus menggunakan AI"
+        }
+      ],
+      "quote": "Yang penting bukan sekadar pandai menggunakan AI, tetapi memahami cara menggunakannya dengan amanah, beretika, kritikal dan bertanggungjawab.",
+      "quote_by": "Peserta Bengkel Komuniti AI",
+      "note": "Berdasarkan 5 borang maklum balas, bengkel 19 September 2026."
+    },
+    "next": {
+      "badge": "Program Seterusnya",
+      "title": "Berminat Dengan Program AATC?",
+      "description": "Daftar minat anda untuk menerima makluman program akan datang, atau anjurkan bengkel khas di sekolah, syarikat atau organisasi anda.",
+      "interest_text": "Daftar Minat",
+      "interest_message": "Hai AATC, saya ingin mendaftar minat untuk program AATC yang akan datang.",
+      "host_text": "Anjurkan di Organisasi Anda",
+      "host_message": "Hai AATC, saya ingin menganjurkan bengkel di organisasi saya."
+    }
+  },
+
   "clients": {
     "_comment": "SEKSYEN KLIEN & KOLABORASI / CLIENTS & PARTNERSHIP SECTION",
     "section_badge": "Rangkaian Kolaborasi",

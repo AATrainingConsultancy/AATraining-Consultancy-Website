@@ -3,7 +3,6 @@
    ========================================================================== */
 
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0');
 
 :root {
   --outline-variant: #8492a6;
@@ -321,7 +320,7 @@ h1, h2, h3, h4, h5, h6, .font-display {
 .bilingual-switcher {
   display: none;
 }
-@media (min-width: 1024px) {
+@media (min-width: 1200px) {
   .bilingual-switcher {
     display: inline-flex;
     background-color: var(--surface-alt);
@@ -387,7 +386,7 @@ h1, h2, h3, h4, h5, h6, .font-display {
   display: none;
 }
 
-@media (min-width: 1024px) {
+@media (min-width: 1200px) {
   .nav-links {
     display: flex;
     gap: 1.5rem;
@@ -423,7 +422,7 @@ h1, h2, h3, h4, h5, h6, .font-display {
 .book-btn {
   display: none;
 }
-@media (min-width: 1024px) {
+@media (min-width: 1200px) {
   .book-btn {
     display: inline-flex;
   }
@@ -439,7 +438,7 @@ h1, h2, h3, h4, h5, h6, .font-display {
   border-radius: var(--radius-sm);
   background-color: var(--surface-alt);
 }
-@media (min-width: 1024px) {
+@media (min-width: 1200px) {
   .mobile-menu-btn {
     display: none;
   }

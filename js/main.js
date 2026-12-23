@@ -58,6 +58,7 @@ document.addEventListener("DOMContentLoaded", () => {
         populateServices(d.services);
         populateFacilities(d.facilities, d.site);
         populateTrainers(d.trainers);
+        if (d.programs) populatePrograms(d.programs, d.site);
         populateClients(d.clients);
         populateEducatorFacilities(d.educator_facilities);
         populateContact(d.contact, d.site);
@@ -121,6 +122,8 @@ function populateHero(hero, site) {
 
   const s = document.getElementById("hero-btn-secondary");
   if (s) { const lbl = s.querySelector(".btn-label"); if (lbl) lbl.textContent = hero.btn_secondary_text; s.href = hero.btn_secondary_href; }
+
+  if (hero.btn_programs_text) setText("hero-btn-programs", hero.btn_programs_text);
 
   const stats = document.getElementById("hero-stats");
   if (stats) stats.innerHTML = hero.stats.map(s =>
@@ -282,6 +285,57 @@ function populateTrainers(t) {
     const el = document.getElementById("trainers-bottom-note");
     if (el) el.style.display = "none";
   }
+}
+
+/* PROGRAMS */
+function populatePrograms(p, site) {
+  const wa = msg => "https://wa.me/" + site.contact.whatsapp_number + "?text=" + encodeURIComponent(msg);
+  const subheading = text => `<h3 class="font-display" style="font-size:1.75rem;font-weight:800;color:var(--primary);margin-bottom:1.5rem;text-align:center;">${text}</h3>`;
+
+  set("programs-header", badge(p.section_badge) + heading(p.section_title) +
+    `<p style="color:var(--text-muted);max-width:600px;margin:1rem auto 0;font-size:1rem;">${p.section_description}</p>`);
+
+  set("programs-grid", p.items.map(i => `
+    <div class="card" style="display:flex;flex-direction:column;overflow:hidden;background-color:#FFFFFF;border:1px solid var(--border);box-shadow:var(--shadow-1);">
+      <img src="${i.photo}" alt="${i.title}" loading="lazy" style="width:100%;height:230px;object-fit:cover;object-position:${i.photo_position || "center"};">
+      <div class="card-body" style="padding:1.5rem;display:flex;flex-direction:column;flex:1;">
+        <span style="color:#B45309;font-size:0.75rem;font-weight:700;text-transform:uppercase;margin-bottom:6px;">${i.tag}</span>
+        <h3 class="font-display" style="font-size:1.25rem;font-weight:700;color:var(--primary);margin-bottom:1rem;">${i.title}</h3>
+        <ul style="display:flex;flex-direction:column;gap:8px;margin-bottom:1rem;padding:0;list-style:none;">
+          ${iconRow("calendar_month", i.date)}${iconRow("groups", i.participants)}
+        </ul>
+        <p style="color:var(--text-muted);font-size:0.875rem;line-height:1.6;flex:1;margin-bottom:1.5rem;">${i.description}</p>
+        ${i.poster ? `<a href="${i.poster}" target="_blank" rel="noopener" style="color:var(--primary);font-weight:700;font-size:0.875rem;margin-bottom:1rem;display:inline-flex;align-items:center;gap:4px;">${p.poster_text} <span class="material-symbols-outlined" style="font-size:16px;">open_in_new</span></a>` : ""}
+        <a href="${wa(p.whatsapp_message.replace("{program}", i.title))}" target="_blank" rel="noopener" class="btn" style="background-color:#F5A623;color:#0B2447;width:100%;justify-content:center;text-align:center;">${p.btn_text}</a>
+      </div>
+    </div>`).join(""));
+
+  set("programs-gallery", subheading(p.gallery_title) +
+    `<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:1.5rem;">` +
+    p.gallery.map(g => `<img src="${g.photo}" alt="${g.alt}" loading="lazy" style="width:100%;height:300px;object-fit:cover;object-position:${g.photo_position || "center"};border-radius:16px;">`).join("") + `</div>`);
+
+  const f = p.feedback;
+  set("programs-feedback", `
+    <div style="background-color:#f8fafc;border:1px solid #e2e8f0;border-radius:24px;padding:3rem 1.5rem;text-align:center;">
+      ${subheading(f.title)}
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.5rem;margin-bottom:2rem;">
+        ${f.stats.map(s => `<div><div class="font-display" style="font-size:2.25rem;font-weight:800;color:#F5A623;">${s.value}</div><div style="font-size:0.9rem;color:var(--text-muted);">${s.label}</div></div>`).join("")}
+      </div>
+      <blockquote style="max-width:720px;margin:0 auto 1.5rem;font-size:1.125rem;line-height:1.7;color:var(--primary);font-weight:600;">“${f.quote}”<div style="font-size:0.875rem;color:var(--text-muted);font-weight:500;margin-top:8px;">— ${f.quote_by}</div></blockquote>
+      <p style="font-size:0.75rem;color:var(--text-muted);">${f.note}</p>
+    </div>`);
+
+  const x = p.next;
+  set("programs-next", `
+    <div style="background-color:#0B2447;border-radius:24px;padding:3rem 1.5rem;text-align:center;border:1px solid rgba(245,166,35,0.3);">
+      ${badge(x.badge)}
+      <h3 class="font-display" style="font-size:1.75rem;font-weight:800;color:#FFFFFF;margin-bottom:1rem;">${x.title}</h3>
+      <p style="color:#cbd5e1;max-width:620px;margin:0 auto 2rem;line-height:1.7;">${x.description}</p>
+      <div style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;">
+        <a href="${wa(x.interest_message)}" target="_blank" rel="noopener" class="btn" style="background-color:#F5A623;color:#0B2447;">${x.interest_text}</a>
+        <a href="${wa(x.host_message)}" target="_blank" rel="noopener" class="btn" style="border:1px solid #FFFFFF;color:#FFFFFF;">${x.host_text}</a>
+      </div>
+    </div>`);
 }
 
 /* CLIENTS */

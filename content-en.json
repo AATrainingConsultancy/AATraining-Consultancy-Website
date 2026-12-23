@@ -51,6 +51,7 @@
       { "label": "Services",   "href": "#kursus-konsultansi" },
       { "label": "Facilities", "href": "#fasiliti" },
       { "label": "Trainers",   "href": "#trainers" },
+      { "label": "Programmes", "href": "#program" },
       { "label": "Clients",    "href": "#klien" },
       { "label": "Contact",    "href": "#hubungi" }
     ],
@@ -65,6 +66,7 @@
     "description": "Leading provider of high-impact corporate training, AI system development, estate & will planning consultancy, and fully-equipped event spaces in Ipoh, Perak.",
     "btn_primary_text": "Explore Courses & Consultancy",
     "btn_primary_href": "#kursus-konsultansi",
+    "btn_programs_text": "See Our Programmes",
     "btn_secondary_text": "Book Seminar Room",
     "btn_secondary_href": "#fasiliti",
 
@@ -278,6 +280,89 @@
       }
     ],
     "bottom_note": "We're expanding! Experienced trainers welcome to apply."
+  },
+
+  "programs": {
+    "_comment": "PAST PROGRAMMES SECTION — Add new programmes under 'items'",
+    "section_badge": "Our Programmes",
+    "section_title": "Past Programmes",
+    "section_description": "Hands-on workshops run by AATC for the community, students and entrepreneurs in Ipoh.",
+    "poster_text": "View Poster",
+    "btn_text": "Organise a Programme Like This",
+    "whatsapp_message": "Hi AATC, I am interested in organising a programme like {program}.",
+    "items": [
+      {
+        "title": "Get to Know AI, Make Life Easier",
+        "tag": "Community AI Workshop Series 1",
+        "photo": "images/program-ai-siri1.jpg",
+        "photo_position": "center",
+        "poster": "",
+        "date": "19 September 2026",
+        "participants": "10 - 20 participants",
+        "description": "A free beginner workshop for the public. Participants learned to use AI as an everyday assistant on their phones."
+      },
+      {
+        "title": "AI Automation for Business & Daily Work",
+        "tag": "Community AI Workshop Series 2",
+        "photo": "images/program-ai-siri2-poster.jpg",
+        "photo_position": "center 5%",
+        "poster": "images/program-ai-siri2-poster.jpg",
+        "date": "19 December 2026",
+        "participants": "10 - 20 participants",
+        "description": "An intermediate hands-on session on AI automation for daily work and small businesses."
+      },
+      {
+        "title": "Edu Games Workshop: Create Games with AI",
+        "tag": "Student Programme",
+        "photo": "images/program-edu-games-poster.jpg",
+        "photo_position": "center 5%",
+        "poster": "images/program-edu-games-poster.jpg",
+        "date": "19 December 2026",
+        "participants": "10 - 20 participants",
+        "description": "A school holiday programme where students from Year 1 to university created educational games using AI."
+      }
+    ],
+    "gallery_title": "Inside Our AI Workshops at AATC",
+    "gallery": [
+      {
+        "photo": "images/program-galeri1.jpg",
+        "alt": "AI workshop participants in the AATC training room"
+      },
+      {
+        "photo": "images/program-galeri2.jpg",
+        "photo_position": "right center",
+        "alt": "A trainer leading an AI workshop session at AATC"
+      }
+    ],
+    "feedback": {
+      "title": "Participant Feedback",
+      "stats": [
+        {
+          "value": "5/5",
+          "label": "rated the workshop Good or Very Good"
+        },
+        {
+          "value": "5/5",
+          "label": "want to be contacted about future programmes"
+        },
+        {
+          "value": "3/5",
+          "label": "are very confident to keep using AI"
+        }
+      ],
+      "quote": "What matters is not just being good at using AI, but understanding how to use it with integrity, ethically, critically and responsibly.",
+      "quote_by": "Community AI Workshop participant",
+      "note": "Based on 5 feedback forms from the 19 September 2026 workshop."
+    },
+    "next": {
+      "badge": "What's Next",
+      "title": "Interested in AATC Programmes?",
+      "description": "Register your interest to hear about future programmes, or host a dedicated workshop at your school, company or organisation.",
+      "interest_text": "Register Interest",
+      "interest_message": "Hi AATC, I would like to register my interest in future AATC programmes.",
+      "host_text": "Host at Your Organisation",
+      "host_message": "Hi AATC, I would like to host a workshop at my organisation."
+    }
   },
 
   "clients": {
