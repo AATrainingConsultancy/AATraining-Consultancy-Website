@@ -49,6 +49,7 @@
     "links": [
       { "label": "Home",       "href": "#" },
       { "label": "Services",   "href": "#kursus-konsultansi" },
+      { "label": "Tuition",    "href": "tuisyen.html?lang=en" },
       { "label": "Facilities", "href": "#fasiliti" },
       { "label": "Trainers",   "href": "#trainers" },
       { "label": "Programmes", "href": "#program" },
@@ -155,6 +156,106 @@
       "link_text": "Get Expert Advice",
       "bullets": ["Conditional Hibah Writing", "1/3 Will Preparation", "Faraid Calculator", "Syariah Consultation"]
     }
+  },
+
+  "tuition": {
+    "_comment": "TUITION CENTRE — used by the homepage banner and tuisyen.html. Early bird prices disappear by themselves after 'early_bird_until' (YYYY-MM-DD).",
+    "name": "Pusat Tuisyen Dr Aziz",
+    "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSeM0xZYv8j2obRwgU_WiZ9Wfy6Ktz3hme25_JzKpt4qIIsTtA/viewform",
+    "early_bird_until": "2026-12-31",
+    "page_title": "Pusat Tuisyen Dr Aziz | Tuition in Ipoh",
+    "banner": {
+      "badge": "Registration Open",
+      "text": "Primary and secondary school tuition in Ipoh, in small classes of around 5 - 12 students.",
+      "more_text": "See Tuition Details"
+    },
+    "student_btn": "Register a Student",
+    "tutor_btn": "Become a Tutor",
+    "ask_btn": "Ask on WhatsApp",
+    "home_text": "Home",
+    "ask_message": "Hi Pusat Tuisyen Dr Aziz, I would like to ask about tuition classes.",
+    "tutor_message": "Hi Pusat Tuisyen Dr Aziz, I am interested in becoming a tutor.\nName:\nSubjects:\nLevel (primary/secondary):\nQualifications:\nTeaching experience:\nAvailable days:",
+    "facts": [
+      {
+        "icon": "school",
+        "text": "Year 1 - 6 and Form 1 - 5"
+      },
+      {
+        "icon": "groups",
+        "text": "Around 5 - 12 students per class"
+      },
+      {
+        "icon": "location_on",
+        "text": "Taman Seri Raia, Ipoh"
+      }
+    ],
+    "subjects_title": "Subjects Offered",
+    "subjects": [
+      {
+        "icon": "menu_book",
+        "name": "Malay"
+      },
+      {
+        "icon": "calculate",
+        "name": "Mathematics"
+      },
+      {
+        "icon": "science",
+        "name": "Science"
+      },
+      {
+        "icon": "translate",
+        "name": "English"
+      },
+      {
+        "icon": "account_balance",
+        "name": "History"
+      }
+    ],
+    "extra_label": "Additional secondary school subjects:",
+    "extra_subjects": "Additional Mathematics, Physics, Chemistry, Biology and Principles of Accounting",
+    "fees_title": "Monthly Fees",
+    "per_month": "/ month",
+    "early_label": "Early bird",
+    "early_note": "Early bird price for registrations until 31 December 2026.",
+    "fees": [
+      {
+        "name": "1 Subject",
+        "price": "RM 70",
+        "early_price": "RM 50"
+      },
+      {
+        "name": "4 Subject Bundle",
+        "price": "RM 250",
+        "early_price": "RM 200"
+      }
+    ],
+    "fees_note": "The RM 100 exercise book payment is separate. Please read the full terms in the registration form.",
+    "steps_title": "How to Register",
+    "steps": [
+      "A parent or guardian fills in the registration form.",
+      "Let us know on WhatsApp at 019-555 2008.",
+      "We contact you with confirmation and class details."
+    ],
+    "tutor": {
+      "title": "Interested in Becoming a Tutor?",
+      "text": "We welcome primary and secondary school tutors. Send us your brief details on WhatsApp."
+    },
+    "faq_title": "Common Questions",
+    "faq": [
+      {
+        "q": "When are the classes?",
+        "a": "The timetable is being arranged. Contact us on WhatsApp for the latest details."
+      },
+      {
+        "q": "When are the fees due?",
+        "a": "The first month is paid before the first class. Later months are paid before the 15th."
+      },
+      {
+        "q": "Where are the classes held?",
+        "a": "1A Persiaran Seri Raia, Taman Seri Raia, Kampung Kepayang, 31300 Ipoh, Perak."
+      }
+    ]
   },
 
   "facilities": {
@@ -448,7 +549,7 @@
     "col2_title": "Quick Links",
     "col2_links": [
       { "label": "Home",             "href": "#" },
-      { "label": "About Us",         "href": "#" },
+      { "label": "About Us",         "href": "#tentang-kami" },
       { "label": "Trainer Roster",   "href": "#trainers" },
       { "label": "Client Network",   "href": "#klien" }
     ],

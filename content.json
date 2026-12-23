@@ -51,6 +51,10 @@
         "href": "#kursus-konsultansi"
       },
       {
+        "label": "Tuisyen",
+        "href": "tuisyen.html"
+      },
+      {
         "label": "Fasiliti",
         "href": "#fasiliti"
       },
@@ -231,6 +235,106 @@
       ]
     }
   },
+  "tuition": {
+    "_comment": "PUSAT TUISYEN — digunakan untuk banner laman utama dan halaman tuisyen.html. Harga awal hilang sendiri selepas tarikh 'early_bird_until' (TTTT-BB-HH).",
+    "name": "Pusat Tuisyen Dr Aziz",
+    "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSeM0xZYv8j2obRwgU_WiZ9Wfy6Ktz3hme25_JzKpt4qIIsTtA/viewform",
+    "early_bird_until": "2026-12-31",
+    "page_title": "Pusat Tuisyen Dr Aziz | Tuisyen di Ipoh",
+    "banner": {
+      "badge": "Pendaftaran Dibuka",
+      "text": "Tuisyen sekolah rendah dan menengah di Ipoh, dalam kelas kecil sekitar 5 - 12 pelajar.",
+      "more_text": "Lihat Maklumat Tuisyen"
+    },
+    "student_btn": "Daftar Pelajar",
+    "tutor_btn": "Jadi Tutor",
+    "ask_btn": "Tanya di WhatsApp",
+    "home_text": "Laman Utama",
+    "ask_message": "Hai Pusat Tuisyen Dr Aziz, saya ingin bertanya tentang kelas tuisyen.",
+    "tutor_message": "Hai Pusat Tuisyen Dr Aziz, saya berminat menjadi tutor.\nNama:\nSubjek:\nTahap (rendah/menengah):\nKelayakan:\nPengalaman mengajar:\nHari yang sesuai:",
+    "facts": [
+      {
+        "icon": "school",
+        "text": "Darjah 1 - 6 dan Tingkatan 1 - 5"
+      },
+      {
+        "icon": "groups",
+        "text": "Sekitar 5 - 12 pelajar sekelas"
+      },
+      {
+        "icon": "location_on",
+        "text": "Taman Seri Raia, Ipoh"
+      }
+    ],
+    "subjects_title": "Subjek Yang Ditawarkan",
+    "subjects": [
+      {
+        "icon": "menu_book",
+        "name": "Bahasa Melayu"
+      },
+      {
+        "icon": "calculate",
+        "name": "Matematik"
+      },
+      {
+        "icon": "science",
+        "name": "Sains"
+      },
+      {
+        "icon": "translate",
+        "name": "Bahasa Inggeris"
+      },
+      {
+        "icon": "account_balance",
+        "name": "Sejarah"
+      }
+    ],
+    "extra_label": "Subjek tambahan sekolah menengah:",
+    "extra_subjects": "Matematik Tambahan, Fizik, Kimia, Biologi dan Prinsip Akaun",
+    "fees_title": "Yuran Bulanan",
+    "per_month": "/ bulan",
+    "early_label": "Harga awal",
+    "early_note": "Harga awal untuk pendaftaran sehingga 31 Disember 2026.",
+    "fees": [
+      {
+        "name": "1 Subjek",
+        "price": "RM 70",
+        "early_price": "RM 50"
+      },
+      {
+        "name": "Gabungan 4 Subjek",
+        "price": "RM 250",
+        "early_price": "RM 200"
+      }
+    ],
+    "fees_note": "Bayaran buku latihan RM 100 adalah berasingan. Sila baca terma penuh dalam borang pendaftaran.",
+    "steps_title": "Cara Mendaftar",
+    "steps": [
+      "Ibu bapa atau penjaga mengisi borang pendaftaran.",
+      "Maklumkan kepada kami melalui WhatsApp 019-555 2008.",
+      "Kami hubungi anda untuk pengesahan dan maklumat kelas."
+    ],
+    "tutor": {
+      "title": "Berminat Menjadi Tutor?",
+      "text": "Kami mengalu-alukan tenaga pengajar sekolah rendah dan menengah. Hantar maklumat ringkas anda melalui WhatsApp."
+    },
+    "faq_title": "Soalan Lazim",
+    "faq": [
+      {
+        "q": "Bilakah jadual kelas?",
+        "a": "Jadual sedang disusun. Hubungi kami di WhatsApp untuk maklumat terkini."
+      },
+      {
+        "q": "Bilakah yuran perlu dibayar?",
+        "a": "Yuran bulan pertama dibayar sebelum kelas pertama. Yuran bulan berikutnya dibayar sebelum 15 haribulan."
+      },
+      {
+        "q": "Di manakah lokasi kelas?",
+        "a": "1A Persiaran Seri Raia, Taman Seri Raia, Kampung Kepayang, 31300 Ipoh, Perak."
+      }
+    ]
+  },
+
   "facilities": {
     "_comment": "SEKSYEN BILIK SEMINAR / SEMINAR ROOMS SECTION",
     "section_badge": "Ruang & Fasiliti Bertaraf Korporat",
@@ -605,7 +709,7 @@
       },
       {
         "label": "Tentang Kami",
-        "href": "#"
+        "href": "#tentang-kami"
       },
       {
         "label": "Barisan Jurulatih",

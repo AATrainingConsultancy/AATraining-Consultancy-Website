@@ -56,6 +56,7 @@ document.addEventListener("DOMContentLoaded", () => {
         populateHero(d.hero, d.site);
         if (d.about) populateAbout(d.about);
         populateServices(d.services);
+        if (d.tuition) populateTuitionBanner(d.tuition, d.site);
         populateFacilities(d.facilities, d.site);
         populateTrainers(d.trainers);
         if (d.programs) populatePrograms(d.programs, d.site);
@@ -216,6 +217,24 @@ function populateServices(s) {
     </div>`;
 
   grid.innerHTML = cards + featured;
+}
+
+/* TUITION BANNER (full page: tuisyen.html) */
+function populateTuitionBanner(t, site) {
+  const page = "tuisyen.html" + (document.documentElement.lang === "en" ? "?lang=en" : "");
+  const tutor = "https://wa.me/" + site.contact.whatsapp_number + "?text=" + encodeURIComponent(t.tutor_message);
+  set("tuition-banner", `
+    <div style="background-color:#0B2447;border-radius:24px;padding:3rem 1.5rem;text-align:center;border:1px solid rgba(245,166,35,0.3);">
+      ${badge(t.banner.badge)}
+      <h2 class="font-display" style="font-size:clamp(1.75rem,4vw,2.25rem);font-weight:800;color:#FFFFFF;margin-bottom:0.75rem;">${t.name}</h2>
+      <p style="color:#cbd5e1;max-width:620px;margin:0 auto 0.75rem;line-height:1.7;">${t.banner.text}</p>
+      <p style="color:#FFFFFF;font-weight:600;font-size:0.95rem;margin-bottom:2rem;">${t.subjects.map(s => s.name).join(" · ")}</p>
+      <div style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;margin-bottom:1.25rem;">
+        <a href="${page}" class="btn" style="background-color:#F5A623;color:#0B2447;">${t.student_btn}</a>
+        <a href="${tutor}" target="_blank" rel="noopener" class="btn" style="border:1px solid #FFFFFF;color:#FFFFFF;">${t.tutor_btn}</a>
+      </div>
+      <a href="${page}" style="color:#F5A623;font-weight:700;font-size:0.9rem;">${t.banner.more_text}</a>
+    </div>`);
 }
 
 /* FACILITIES */
