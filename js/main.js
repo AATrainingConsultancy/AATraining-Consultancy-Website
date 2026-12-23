@@ -21,9 +21,8 @@ document.addEventListener("DOMContentLoaded", () => {
   /* BILINGUAL SWITCHER */
   document.querySelectorAll(".bilingual-btn").forEach(btn => {
     btn.addEventListener("click", e => {
-      document.querySelectorAll(".bilingual-btn").forEach(b => b.classList.remove("active"));
-      e.target.classList.add("active");
-      const lang = e.target.textContent.trim().toLowerCase();
+      const lang = e.currentTarget.dataset.lang;
+      document.querySelectorAll(".bilingual-btn").forEach(b => b.classList.toggle("active", b.dataset.lang === lang));
       const file = lang === "en" ? "content-en.json" : "content.json";
       loadContent(file);
     });
@@ -51,12 +50,13 @@ document.addEventListener("DOMContentLoaded", () => {
     fetch(file)
       .then(r => r.json())
       .then(d => {
+        document.documentElement.lang = file === "content-en.json" ? "en" : "ms";
         populateMeta(d);
         populateNav(d.nav, d.site);
         populateHero(d.hero, d.site);
         if (d.about) populateAbout(d.about);
         populateServices(d.services);
-        populateFacilities(d.facilities);
+        populateFacilities(d.facilities, d.site);
         populateTrainers(d.trainers);
         populateClients(d.clients);
         populateEducatorFacilities(d.educator_facilities);
@@ -216,7 +216,7 @@ function populateServices(s) {
 }
 
 /* FACILITIES */
-function populateFacilities(f) {
+function populateFacilities(f, site) {
   set("facilities-header", badge(f.section_badge) + heading(f.section_title));
 
   const grid = document.getElementById("facilities-grid");
@@ -224,11 +224,12 @@ function populateFacilities(f) {
 
   grid.innerHTML = f.rooms.map(r => {
     const pop = r.popular;
+    const waUrl = "https://wa.me/" + site.contact.whatsapp_number + "?text=" + encodeURIComponent(f.whatsapp_message.replace("{room}", r.name));
     const border = pop ? "border:2px solid #F5A623;box-shadow:0 10px 25px rgba(245,166,35,0.15);" : "border:1px solid var(--border);box-shadow:var(--shadow-1);";
     const capTop = pop ? "top:30px;" : "top:12px;";
     return `
     <div class="card" style="display:flex;flex-direction:column;overflow:hidden;background-color:#FFFFFF;${border}position:relative;">
-      ${pop ? `<div style="position:absolute;top:0;left:0;right:0;background-color:#F5A623;color:#0B2447;text-align:center;font-size:0.75rem;font-weight:700;padding:4px;z-index:2;">PILIHAN POPULAR</div>` : ""}
+      ${pop ? `<div style="position:absolute;top:0;left:0;right:0;background-color:#F5A623;color:#0B2447;text-align:center;text-transform:uppercase;font-size:0.75rem;font-weight:700;padding:4px;z-index:2;">${f.popular_label}</div>` : ""}
       <div style="height:200px;background-color:#e2e8f0;position:relative;">
         <img src="${r.photo}" alt="${r.name}" loading="lazy" style="width:100%;height:100%;object-fit:cover;" onerror="this.style.display='none'">
         <div style="position:absolute;${capTop}right:12px;background-color:#0B2447;color:#FFFFFF;padding:4px 12px;border-radius:9999px;font-size:0.75rem;font-weight:700;display:flex;align-items:center;gap:4px;z-index:2;">
@@ -241,10 +242,11 @@ function populateFacilities(f) {
           ${r.amenities.map(a => iconRow(a.icon, a.label)).join("")}
         </ul>
         <div style="margin-bottom:1.5rem;">
-          <span style="font-size:0.75rem;color:var(--text-muted);font-weight:600;text-transform:uppercase;">Kadar Sewaan Harian</span>
-          <div style="font-size:1.5rem;font-weight:800;color:#F5A623;">${r.daily_rate} <span style="font-size:0.875rem;color:var(--text-muted);font-weight:500;">/ hari</span></div>
+          <span style="font-size:0.75rem;color:var(--text-muted);font-weight:600;text-transform:uppercase;">${f.rate_label}</span>
+          <div style="font-size:1.5rem;font-weight:800;color:#F5A623;">${r.hourly_rate} <span style="font-size:0.875rem;color:var(--text-muted);font-weight:500;">${f.rate_unit}</span></div>
+          ${f.price_note ? `<p style="font-size:0.75rem;color:var(--text-muted);line-height:1.5;margin-top:6px;">${f.price_note}</p>` : ""}
         </div>
-        <a href="#hubungi" class="btn" style="background-color:#F5A623;color:#0B2447;width:100%;justify-content:center;">${f.book_btn_text}</a>
+        <a href="${waUrl}" target="_blank" rel="noopener" class="btn" style="background-color:#F5A623;color:#0B2447;width:100%;justify-content:center;">${f.book_btn_text}</a>
       </div>
     </div>`;
   }).join("");
@@ -362,6 +364,7 @@ function populateEducatorFacilities(e) {
 /* CONTACT */
 function populateContact(c, site) {
   set("contact-header", badge(c.section_badge) + heading(c.section_title));
+  document.querySelectorAll("[data-label]").forEach(el => { el.textContent = c.labels[el.dataset.label]; });
   setText("contact-form-title",  c.form_title);
   setText("contact-address",     `${site.contact.address_line1} ${site.contact.address_line2} ${site.contact.address_line3}`);
   setText("contact-phone",       `${site.contact.phone_1} / ${site.contact.phone_2}`);
@@ -370,7 +373,7 @@ function populateContact(c, site) {
   setText("contact-hours-we",    site.contact.operating_hours_weekend);
   const select = document.getElementById("jenis_tempahan");
   if (select && c.booking_types) {
-    select.innerHTML = `<option value="" disabled selected>Sila Pilih...</option>` +
+    select.innerHTML = `<option value="" disabled selected>${c.labels.select_placeholder}</option>` +
       c.booking_types.map(t => `<option value="${t.value}">${t.label}</option>`).join("");
   }
 
@@ -410,7 +413,7 @@ function populateContact(c, site) {
       const submitBtn = form.querySelector('button[type="submit"]');
       const originalBtnText = submitBtn.innerHTML;
       
-      submitBtn.innerHTML = 'Menghantar... <span class="material-symbols-outlined" style="font-size:18px;margin-left:4px;">hourglass_empty</span>';
+      submitBtn.innerHTML = c.labels.sending + ' <span class="material-symbols-outlined" style="font-size:18px;margin-left:4px;">hourglass_empty</span>';
       submitBtn.disabled = true;
 
       fetch(form.action, {
@@ -427,10 +430,10 @@ function populateContact(c, site) {
             setTimeout(() => { successMsg.style.display = "none"; }, 8000);
           }
         } else {
-          alert("Ralat semasa menghantar borang. Sila cuba lagi.");
+          alert(c.labels.error_submit);
         }
       }).catch(error => {
-        alert("Ralat sambungan. Sila cuba lagi.");
+        alert(c.labels.error_connection);
       }).finally(() => {
         submitBtn.innerHTML = originalBtnText;
         submitBtn.disabled = false;

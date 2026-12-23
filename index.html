@@ -9,15 +9,16 @@
   <!-- Open Graph -->
   <meta property="og:title" content="AATC Training &amp; Consultancy in Ipoh">
   <meta property="og:description" content="Peneraju latihan korporat berimpak tinggi, pembangunan AI, khidmat pusaka &amp; wasiat, dan sewaan fasiliti di Ipoh, Perak.">
-  <meta property="og:image" content="images/logo.png">
+  <meta property="og:image" content="https://aatctraining.com/images/logo.png">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://aatc.com.my/">
+  <meta property="og:url" content="https://aatctraining.com/">
+  <link rel="canonical" href="https://aatctraining.com/">
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0..1,0" rel="stylesheet">
 
   <!-- Styles -->
   <link rel="stylesheet" href="css/style.css">
@@ -44,8 +45,8 @@
         <!-- Actions -->
         <div class="nav-actions">
           <div class="bilingual-switcher">
-            <button class="bilingual-btn active" type="button">BM</button>
-            <button class="bilingual-btn" type="button">EN</button>
+            <button class="bilingual-btn active" type="button" data-lang="bm">BM</button>
+            <button class="bilingual-btn" type="button" data-lang="en">EN</button>
           </div>
           <a href="#hubungi" class="btn btn-accent btn-sm book-btn">Tempah Sekarang</a>
           <button class="mobile-menu-btn" aria-label="Toggle Menu">
@@ -58,6 +59,10 @@
     <!-- Mobile slide-down panel — populated by JS -->
     <div class="mobile-nav-panel">
       <nav id="mobile-nav-links" class="mobile-nav-links"></nav>
+      <div class="mobile-lang-switcher">
+        <button class="bilingual-btn active" type="button" data-lang="bm">Bahasa Melayu</button>
+        <button class="bilingual-btn" type="button" data-lang="en">English</button>
+      </div>
     </div>
   </header>
 
@@ -230,14 +235,14 @@
 
           <!-- LEFT: Contact info -->
           <div class="card" style="background-color:#0B2447;color:#FFFFFF;padding:2rem;border-radius:16px;border:none;box-shadow:var(--shadow-2);display:flex;flex-direction:column;gap:1.5rem;">
-            <h3 class="font-display" style="font-size:1.5rem;font-weight:700;color:#F5A623;margin-bottom:0.5rem;">Maklumat Perhubungan</h3>
+            <h3 data-label="info_title" class="font-display" style="font-size:1.5rem;font-weight:700;color:#F5A623;margin-bottom:0.5rem;">Maklumat Perhubungan</h3>
 
             <div style="display:flex;align-items:flex-start;gap:1rem;">
               <div style="background:rgba(245,166,35,0.1);color:#F5A623;padding:10px;border-radius:50%;display:flex;">
                 <span class="material-symbols-outlined">location_on</span>
               </div>
               <div>
-                <p style="font-size:0.875rem;color:#F5A623;font-weight:700;text-transform:uppercase;margin-bottom:4px;">Alamat</p>
+                <p data-label="address" style="font-size:0.875rem;color:#F5A623;font-weight:700;text-transform:uppercase;margin-bottom:4px;">Alamat</p>
                 <p id="contact-address" style="font-size:0.95rem;line-height:1.5;color:#e2e8f0;"></p>
               </div>
             </div>
@@ -247,7 +252,7 @@
                 <span class="material-symbols-outlined">phone</span>
               </div>
               <div>
-                <p style="font-size:0.875rem;color:#F5A623;font-weight:700;text-transform:uppercase;margin-bottom:4px;">Telefon</p>
+                <p data-label="phone" style="font-size:0.875rem;color:#F5A623;font-weight:700;text-transform:uppercase;margin-bottom:4px;">Telefon</p>
                 <p id="contact-phone" style="font-size:0.95rem;line-height:1.5;color:#e2e8f0;"></p>
               </div>
             </div>
@@ -257,7 +262,7 @@
                 <span class="material-symbols-outlined">mail</span>
               </div>
               <div>
-                <p style="font-size:0.875rem;color:#F5A623;font-weight:700;text-transform:uppercase;margin-bottom:4px;">Email</p>
+                <p data-label="email" style="font-size:0.875rem;color:#F5A623;font-weight:700;text-transform:uppercase;margin-bottom:4px;">Email</p>
                 <p id="contact-email" style="font-size:0.95rem;line-height:1.5;color:#e2e8f0;"></p>
               </div>
             </div>
@@ -267,7 +272,7 @@
                 <span class="material-symbols-outlined">schedule</span>
               </div>
               <div>
-                <p style="font-size:0.875rem;color:#F5A623;font-weight:700;text-transform:uppercase;margin-bottom:4px;">Waktu Operasi</p>
+                <p data-label="hours" style="font-size:0.875rem;color:#F5A623;font-weight:700;text-transform:uppercase;margin-bottom:4px;">Waktu Operasi</p>
                 <p id="contact-hours-wd" style="font-size:0.95rem;color:#e2e8f0;"></p>
                 <p id="contact-hours-we" style="font-size:0.95rem;color:#e2e8f0;"></p>
               </div>
@@ -298,36 +303,36 @@
             <form id="contact-form" action="https://formspree.io/f/mnpnvbpo" method="POST" style="display:flex;flex-direction:column;gap:1.25rem;">
 
               <div style="display:flex;flex-direction:column;gap:6px;">
-                <label for="nama" style="font-size:0.875rem;font-weight:600;color:var(--on-surface);">Nama Penuh *</label>
+                <label data-label="name" for="nama" style="font-size:0.875rem;font-weight:600;color:var(--on-surface);">Nama Penuh *</label>
                 <input type="text" id="nama" name="nama" required style="width:100%;padding:12px 16px;border:1px solid var(--outline-variant);border-radius:8px;font-family:inherit;font-size:0.95rem;outline:none;transition:border-color 0.2s;" onfocus="this.style.borderColor='#F5A623'" onblur="this.style.borderColor='var(--outline-variant)'">
               </div>
 
               <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.25rem;">
                 <div style="display:flex;flex-direction:column;gap:6px;">
-                  <label for="email" style="font-size:0.875rem;font-weight:600;color:var(--on-surface);">Email *</label>
+                  <label data-label="form_email" for="email" style="font-size:0.875rem;font-weight:600;color:var(--on-surface);">Email *</label>
                   <input type="email" id="email" name="email" required style="width:100%;padding:12px 16px;border:1px solid var(--outline-variant);border-radius:8px;font-family:inherit;font-size:0.95rem;outline:none;transition:border-color 0.2s;" onfocus="this.style.borderColor='#F5A623'" onblur="this.style.borderColor='var(--outline-variant)'">
                 </div>
                 <div style="display:flex;flex-direction:column;gap:6px;">
-                  <label for="telefon" style="font-size:0.875rem;font-weight:600;color:var(--on-surface);">Telefon *</label>
+                  <label data-label="form_phone" for="telefon" style="font-size:0.875rem;font-weight:600;color:var(--on-surface);">Telefon *</label>
                   <input type="tel" id="telefon" name="telefon" required style="width:100%;padding:12px 16px;border:1px solid var(--outline-variant);border-radius:8px;font-family:inherit;font-size:0.95rem;outline:none;transition:border-color 0.2s;" onfocus="this.style.borderColor='#F5A623'" onblur="this.style.borderColor='var(--outline-variant)'">
                 </div>
               </div>
 
               <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.25rem;">
                 <div style="display:flex;flex-direction:column;gap:6px;">
-                  <label for="jenis_tempahan" style="font-size:0.875rem;font-weight:600;color:var(--on-surface);">Jenis Tempahan</label>
+                  <label data-label="booking_type" for="jenis_tempahan" style="font-size:0.875rem;font-weight:600;color:var(--on-surface);">Jenis Tempahan</label>
                   <select id="jenis_tempahan" name="jenis_tempahan" style="width:100%;padding:12px 16px;border:1px solid var(--outline-variant);border-radius:8px;font-family:inherit;font-size:0.95rem;outline:none;transition:border-color 0.2s;background-color:#FFFFFF;cursor:pointer;" onfocus="this.style.borderColor='#F5A623'" onblur="this.style.borderColor='var(--outline-variant)'">
                     <!-- Populated by JS -->
                   </select>
                 </div>
                 <div style="display:flex;flex-direction:column;gap:6px;">
-                  <label for="tarikh" style="font-size:0.875rem;font-weight:600;color:var(--on-surface);">Tarikh (Pilihan)</label>
+                  <label data-label="date" for="tarikh" style="font-size:0.875rem;font-weight:600;color:var(--on-surface);">Tarikh (Pilihan)</label>
                   <input type="date" id="tarikh" name="tarikh" style="width:100%;padding:12px 16px;border:1px solid var(--outline-variant);border-radius:8px;font-family:inherit;font-size:0.95rem;outline:none;transition:border-color 0.2s;" onfocus="this.style.borderColor='#F5A623'" onblur="this.style.borderColor='var(--outline-variant)'">
                 </div>
               </div>
 
               <div style="display:flex;flex-direction:column;gap:6px;">
-                <label for="mesej" style="font-size:0.875rem;font-weight:600;color:var(--on-surface);">Mesej / Nota *</label>
+                <label data-label="message" for="mesej" style="font-size:0.875rem;font-weight:600;color:var(--on-surface);">Mesej / Nota *</label>
                 <textarea id="mesej" name="mesej" rows="4" required style="width:100%;padding:12px 16px;border:1px solid var(--outline-variant);border-radius:8px;font-family:inherit;font-size:0.95rem;outline:none;transition:border-color 0.2s;resize:vertical;" onfocus="this.style.borderColor='#F5A623'" onblur="this.style.borderColor='var(--outline-variant)'"></textarea>
               </div>
               

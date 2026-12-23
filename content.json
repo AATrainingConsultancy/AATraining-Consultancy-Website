@@ -236,7 +236,7 @@
         "capacity": "10 - 30 Pax",
         "photo": "images/room1-tuition.png",
         "_photo_comment": "EDIT: Gantikan dengan gambar bilik sebenar — letakkan dalam images/ dengan nama room1.jpg",
-        "daily_rate": "RM 400",
+        "hourly_rate": "Dari RM 50",
         "amenities": [
           {
             "icon": "ac_unit",
@@ -258,7 +258,7 @@
         "capacity": "40 - 60 Pax",
         "photo": "images/room3-seminar.png",
         "_photo_comment": "EDIT: Gantikan dengan gambar bilik sebenar — letakkan dalam images/ dengan nama room2.jpg",
-        "daily_rate": "RM 850",
+        "hourly_rate": "Dari RM 85",
         "amenities": [
           {
             "icon": "cast",
@@ -280,7 +280,7 @@
         "capacity": "10 - 12 Pax",
         "photo": "images/room2-meeting.jpg",
         "_photo_comment": "EDIT: Gantikan dengan gambar bilik sebenar — letakkan dalam images/ dengan nama room3.jpg",
-        "daily_rate": "RM 400",
+        "hourly_rate": "Dari RM 40",
         "amenities": [
           {
             "icon": "event_seat",
@@ -298,6 +298,11 @@
         "popular": false
       }
     ],
+    "rate_label": "Kadar Sewaan Sejam",
+    "rate_unit": "/ jam",
+    "popular_label": "Pilihan Popular",
+    "whatsapp_message": "Hai AATC, saya ingin menempah {room}.",
+    "price_note": "Harga tertakluk kepada tempahan dan ketersediaan.",
     "book_btn_text": "Tempah Sekarang"
   },
   "trainers": {
@@ -352,8 +357,8 @@
       {
         "name": "Sir. Mohammad Zulkamal",
         "title": "Jurulatih & Perunding",
-        "photo": "images/trainer4.png",
-        "photo_hover": "images/trainer4-alt.png",
+        "photo": "images/trainer4.jpg",
+        "photo_hover": "images/trainer4-alt.jpg",
         "image_position": "top center",
         "hover_image_position": "top center",
         "credentials": [
@@ -468,6 +473,23 @@
     "map_embed_url": "https://maps.google.com/maps?q=1A%20Persiaran%20Seri%20Raia%2C%20Taman%20Seri%20Raia%2C%2031300%20Ipoh%2C%20Perak&output=embed",
     "map_directions_url": "https://www.google.com/maps/search/?api=1&query=1A+Persiaran+Seri+Raia,+Taman+Seri+Raia,+31300+Ipoh,+Perak",
     "map_directions_text": "Dapatkan Arah",
+    "labels": {
+      "info_title": "Maklumat Perhubungan",
+      "address": "Alamat",
+      "phone": "Telefon",
+      "email": "Email",
+      "hours": "Waktu Operasi",
+      "name": "Nama Penuh *",
+      "form_email": "Email *",
+      "form_phone": "Telefon *",
+      "booking_type": "Jenis Tempahan",
+      "date": "Tarikh (Pilihan)",
+      "message": "Mesej / Nota *",
+      "select_placeholder": "Sila Pilih...",
+      "sending": "Menghantar...",
+      "error_submit": "Ralat semasa menghantar borang. Sila cuba lagi.",
+      "error_connection": "Ralat sambungan. Sila cuba lagi."
+    },
     "booking_types": [
       {
         "value": "bilik_seminar",

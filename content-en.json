@@ -166,7 +166,7 @@
         "capacity": "10 - 30 Pax",
         "photo": "images/room1-tuition.png",
         "_photo_comment": "EDIT: Replace with actual room photo — place in images/ with name room1.jpg",
-        "daily_rate": "RM 400",
+        "hourly_rate": "From RM 50",
         "amenities": [
           { "icon": "ac_unit",    "label": "Fully Air-Conditioned" },
           { "icon": "wifi",       "label": "High-Speed Internet" },
@@ -179,7 +179,7 @@
         "capacity": "40 - 60 Pax",
         "photo": "images/room3-seminar.png",
         "_photo_comment": "EDIT: Replace with actual room photo — place in images/ with name room2.jpg",
-        "daily_rate": "RM 850",
+        "hourly_rate": "From RM 85",
         "amenities": [
           { "icon": "cast",    "label": "Projector & Large Screen" },
           { "icon": "mic",     "label": "PA System & Microphones" },
@@ -192,7 +192,7 @@
         "capacity": "10 - 12 Pax",
         "photo": "images/room2-meeting.jpg",
         "_photo_comment": "EDIT: Replace with actual room photo — place in images/ with name room3.jpg",
-        "daily_rate": "RM 400",
+        "hourly_rate": "From RM 40",
         "amenities": [
           { "icon": "event_seat", "label": "Executive Seating" },
           { "icon": "tv",         "label": "Smart TV for Display" },
@@ -201,6 +201,11 @@
         "popular": false
       }
     ],
+    "rate_label": "Hourly Rental Rate",
+    "rate_unit": "/ hour",
+    "popular_label": "Popular Choice",
+    "whatsapp_message": "Hi AATC, I would like to book the {room}.",
+    "price_note": "Price subject to booking and availability.",
     "book_btn_text": "Book Now"
   },
 
@@ -245,8 +250,8 @@
       {
         "name": "Sir. Mohammad Zulkamal",
         "title": "Trainer & Consultant",
-        "photo": "images/trainer4.png",
-        "photo_hover": "images/trainer4-alt.png",
+        "photo": "images/trainer4.jpg",
+        "photo_hover": "images/trainer4-alt.jpg",
         "image_position": "top center",
         "hover_image_position": "top center",
         "credentials": ["Business Studies", "Banking", "Sports & Fitness"],
@@ -327,6 +332,23 @@
     "map_embed_url": "https://maps.google.com/maps?q=1A%20Persiaran%20Seri%20Raia%2C%20Taman%20Seri%20Raia%2C%2031300%20Ipoh%2C%20Perak&output=embed",
     "map_directions_url": "https://www.google.com/maps/search/?api=1&query=1A+Persiaran+Seri+Raia,+Taman+Seri+Raia,+31300+Ipoh,+Perak",
     "map_directions_text": "Get Directions",
+    "labels": {
+      "info_title": "Contact Information",
+      "address": "Address",
+      "phone": "Phone",
+      "email": "Email",
+      "hours": "Operating Hours",
+      "name": "Full Name *",
+      "form_email": "Email *",
+      "form_phone": "Phone *",
+      "booking_type": "Booking Type",
+      "date": "Date (Optional)",
+      "message": "Message / Notes *",
+      "select_placeholder": "Please Select...",
+      "sending": "Sending...",
+      "error_submit": "There was an error sending the form. Please try again.",
+      "error_connection": "Connection error. Please try again."
+    },
     "booking_types": [
       { "value": "bilik_seminar", "label": "Seminar Room" },
       { "value": "latihan",       "label": "Training Program" },
